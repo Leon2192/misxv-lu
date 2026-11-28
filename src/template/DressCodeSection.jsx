@@ -21,8 +21,6 @@ export default function DressCodeSection({ onOpen }) {
                 </h4>
                 <p className="dress-code-note">Color reservado: Plateado</p>
               </div>
-              <div className="uagb-ifb-separator">
-              </div>
             </div>
           </div>
           <div style={{"height": "40px"}} aria-hidden="true" className="wp-block-spacer">

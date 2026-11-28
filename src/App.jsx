@@ -4,6 +4,7 @@ import DressCodeSection from './template/DressCodeSection.jsx';
 import VenueSection from './template/VenueSection.jsx';
 import DateSection from './template/DateSection.jsx';
 import AttendanceSection from './template/AttendanceSection.jsx';
+import SongSuggestionsSection from './template/SongSuggestionsSection.jsx';
 import InstagramSection from './template/InstagramSection.jsx';
 import GiftsSection from './template/GiftsSection.jsx';
 import ClosingBanner from './template/ClosingBanner.jsx';
@@ -23,11 +24,8 @@ export default function App() {
       <GiftsSection onOpen={setModal} />
       <InstagramSection />
       <AttendanceSection />
-      <div style={{"height": "30px"}} aria-hidden="true" className="wp-block-spacer">
-      </div>
+      <SongSuggestionsSection />
       <ClosingBanner />
-      <div style={{"height": "30px"}} aria-hidden="true" className="wp-block-spacer">
-      </div>
       </main>
       <Modal type={modal} onClose={() => setModal(null)} />
     </div>

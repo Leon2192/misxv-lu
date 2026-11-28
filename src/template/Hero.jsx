@@ -1,9 +1,10 @@
 export default function Hero() {
   return (
-    <div
+    <section
       className="wp-block-uagb-container uagb-block-d321cf4e alignfull uagb-is-root-container"
-      role="img"
       aria-label="Portada de la invitación"
-    />
+    >
+      <a className="hero-next-section" href="#cuenta-regresiva" aria-label="Ir a la cuenta regresiva" />
+    </section>
   );
 }

@@ -13,6 +13,8 @@ export const invitation = {
   dressCode: 'ELEGANTE',
   hashtag: '#LUFEST',
   rsvpDeadline: 'ANTES DEL 1 DE ENERO DE 2027',
+  rsvpUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScY55t3DxwZYLyj0iSbOgw5LfwvJ6xgaAhma_gmS7CAzgmF_g/viewform',
+  songSuggestionsUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSdVH1VZ7NZIwM5t5TByfIZ3Qkdnr2q6nDjCINeN_o6XkjrWSQ/viewform',
   giftAlias: 'ulloalu12',
   giftCvu: '000000310009390202880',
 };

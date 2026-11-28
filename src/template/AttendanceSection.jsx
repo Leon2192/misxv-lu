@@ -27,7 +27,7 @@ export default function AttendanceSection() {
           <div style={{"height": "20px"}} aria-hidden="true" className="wp-block-spacer">
           </div>
           <div className="attendance-action">
-            <button className="reference-button" type="button">Confirmar</button>
+            <a className="reference-button" href={data.rsvpUrl}>Confirmar</a>
           </div>
           <div style={{"height": "40px"}} aria-hidden="true" className="wp-block-spacer">
           </div>
