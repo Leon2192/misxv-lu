@@ -23,7 +23,7 @@ Abrí http://127.0.0.1:5173.
 - `public/assets/portadalu.jpeg`: portada.
 - `public/images/`: fotografías de la galería.
 - `public/gracias.jpeg`: imagen de cierre.
-- `public/mini.jpeg` e `index.html`: imagen y metadatos de la vista previa al compartir el enlace.
+- `public/mini.png` e `index.html`: imagen y metadatos de la vista previa al compartir el enlace.
 
 La fecha del evento es el 12 de febrero de 2027 a las 21:00, hora argentina. En móviles, una flecha al pie de la portada lleva a la cuenta regresiva. La galería permite ampliar las cinco fotos. El botón de asistencia abre el formulario de confirmación de Google. No se reproduce música ni se muestra una pantalla de ingreso.
 
