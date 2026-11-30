@@ -48,8 +48,4 @@ npm run preview
 
 La compilación queda en `dist/`. Volvé a compilar después de descargar nuevos recursos para incluirlos. El proyecto no se publicó.
 
-Al publicar, usá la URL pública de la invitación como `base` para que los metadatos de la miniatura incluyan una URL absoluta:
-
-```bash
-npm run build -- --base=https://tu-dominio.example/
-```
+La vista previa usa URLs absolutas en `index.html`. Si cambia el dominio público, actualizá `og:url`, `og:image` y `twitter:image` antes de volver a compilar.
