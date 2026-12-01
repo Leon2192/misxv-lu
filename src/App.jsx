@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Modal from './components/Modal.jsx';
+import MusicToggle from './components/MusicToggle.jsx';
 import DressCodeSection from './template/DressCodeSection.jsx';
 import VenueSection from './template/VenueSection.jsx';
 import DateSection from './template/DateSection.jsx';
@@ -15,6 +16,7 @@ export default function App() {
   const [modal, setModal] = useState(null);
   return (
     <div className="wp-site-blocks">
+      <MusicToggle />
       <main className="entry-content wp-block-post-content has-global-padding is-layout-constrained">
       <Hero />
       <CountdownSection />

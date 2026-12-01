@@ -3,7 +3,7 @@ export const invitation = {
   name: 'LU',
   date: '2027-02-12T21:00:00-03:00',
   dateLabel: '12 DE FEBRERO 2027',
-  timeLabel: '21:00 HS',
+  timeLabel: '21:00 hs hasta las 05:00 hs',
   venue: {
     name: 'Circulo Olivos Eventos',
     address: 'San Lorenzo 60, La Lucila, Buenos Aires',
